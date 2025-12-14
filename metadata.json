@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Consórcio Inteligente",
+  "description": "Um simulador de consórcio moderno que calcula parcelas, taxas e oferece análise financeira via IA para ajudar na tomada de decisão.",
+  "requestFramePermissions": []
+}
